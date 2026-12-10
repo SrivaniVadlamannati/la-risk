@@ -1,0 +1,6 @@
+.DS_Store
+data/NRI_Table_CensusTracts/
+data/tl_2021_06_tract/
+data/CALIFORNIA.csv
+.ipynb_checkpoints/
+__pycache__/
